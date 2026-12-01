@@ -37,6 +37,7 @@ bars:
     widgets:
       left:
       - quick_launch
+      - window_switcher
       - komorebi_workspaces
       - komorebi_active_layout
       center:
@@ -226,6 +227,27 @@ widgets:
         color: "grey"
         radius: 6
         offset: [ 1, 1 ]
+  window_switcher:
+    type: "yasb.window_switcher.WindowSwitcherWidget"
+    options:
+      label: "<span></span>"
+      icon_size: 48
+      max_visible_apps: 6
+      show_title: true
+      preview:
+        enabled: false
+        width: 240
+      popup:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        dark_mode: true
+      keybindings:
+        # hold alt, tap s to cycle, release alt to switch (alt + w is komorebi's half/full screen toggle)
+        - keys: "alt+s"
+          action: "toggle_window_switcher"
+          screen: "cursor"
   komorebi_active_layout:
     type: "komorebi.active_layout.ActiveLayoutWidget"
     options:

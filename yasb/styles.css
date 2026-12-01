@@ -1334,3 +1334,7 @@
 .komorebi-layout-menu .menu-item-icon { font-family: var(--icons-font-fallback); font-size: 14px; }
 .komorebi-layout-menu .menu-item-text { font-family: var(--system-font); padding-left: 6px; }
 .komorebi-layout-menu .menu-item:hover { background-color: var(--yasb-white-alpha-10); }
+
+/* WINDOW SWITCHER (added 2026-11-27) */
+.window-switcher-widget .icon { font-family: var(--icons-font-fallback); font-size: 14px; }
+.window-switcher-popup .item.active { border: 4px solid #049afd; }
